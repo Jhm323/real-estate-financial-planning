@@ -2,6 +2,7 @@ import "server-only";
 import { redirect } from "next/navigation";
 import { connection } from "next/server";
 import { cache } from "react";
+import { missingSettings } from "@/lib/setup/requiredSettings";
 import { verifiedUser, type SignedInUser } from "./claims";
 import { createSupabaseServerClient } from "./supabaseServer";
 
@@ -12,6 +13,8 @@ export const getCurrentUser = cache(async (): Promise<SignedInUser | null> => {
   // Marks the render as per-request before Supabase reads the clock (token expiry),
   // which Next.js 16 otherwise rejects during prerendering.
   await connection();
+  // Before setup there is nobody to be; the proxy shows the setup page instead.
+  if (missingSettings().length > 0) return null;
   return verifiedUser(await createSupabaseServerClient());
 });
 
