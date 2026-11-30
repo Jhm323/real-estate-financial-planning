@@ -1,0 +1,43 @@
+.finances-section {
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  /* Clears the sticky section nav when jumped to. */
+  scroll-margin-top: 4rem;
+}
+
+.finances-section__summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.finances-section__summary::-webkit-details-marker {
+  display: none;
+}
+
+.finances-section__summary::before {
+  content: "▸";
+  color: var(--muted);
+  transition: transform 0.15s ease;
+}
+
+.finances-section[open] > .finances-section__summary::before {
+  transform: rotate(90deg);
+}
+
+.finances-section__title {
+  font-size: 1.15rem;
+}
+
+.finances-section__body {
+  padding-bottom: 1.5rem;
+}
+
+.finances-section__note {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}

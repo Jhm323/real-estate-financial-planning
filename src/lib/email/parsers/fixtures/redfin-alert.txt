@@ -1,0 +1,35 @@
+Redfin (https://www.redfin.com/)
+
+* Favorite Listings *
+
+Price Drop
+100 Sample Farm Rd, Salisbury, NC 28146
+3 Beds, 2 Baths, 1647 Sq. Ft.
+Price: $239,000 (Previous price: $249,977)
+Tour home: https://www.redfin.com/tours/checkout/times?listingId=111&inquirySource=111&propertyId=1001&utm_source=myredfin
+
+* Related to your search *
+* Nearby similar homes *
+
+Contingent
+200 Example Downs Ln, Charlotte, NC 28270
+4 Beds, 2.5 Baths, 2,802 Sq. Ft.
+Price: $674,000
+Tour home: https://www.redfin.com/tours/checkout/times?listingId=222&propertyId=1002&utm_source=myredfin
+
+Updated MLS Listing
+300 Test Hill Dr, Salisbury, NC 28146
+1 Bed, 1.5 Baths
+Price: $209,500
+Open Houses:
+- Sat, Nov 21 9am-7pm
+- Sun, Nov 22 9am-7pm
+Tour home: https://www.redfin.com/tours/checkout/times?listingId=333&propertyId=1003&utm_source=myredfin
+
+Estimate your rate in about 5 minutes; it won't affect your credit
+Get prequalified: https://www.redfin.com/mortgage-get-pre-approved?context=178
+
+Download the Redfin App on the Apple App Store: https://redfin.onelink.me/x
+
+Email Settings:
+https://www.redfin.com/myredfin/alerts-settings

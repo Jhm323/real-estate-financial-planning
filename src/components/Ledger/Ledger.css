@@ -1,0 +1,97 @@
+/* Spreadsheet-style grid where each row is its own <form>. */
+.ledger {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  overflow-x: auto;
+}
+
+.ledger--income {
+  --ledger-columns: minmax(10rem, 2fr) 7rem 7rem minmax(8rem, 2fr) 8.5rem;
+}
+
+.ledger--budget {
+  --ledger-columns: minmax(10rem, 2fr) 7rem 9rem 6.5rem 7rem 4rem minmax(8rem, 2fr) 8.5rem;
+}
+
+.ledger__header,
+.ledger__row,
+.ledger__footer {
+  display: grid;
+  grid-template-columns: var(--ledger-columns);
+  gap: 0.5rem;
+  align-items: center;
+  min-width: max-content;
+}
+
+.ledger__header {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ledger__row--new {
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+}
+
+.ledger__footer {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  font-weight: 600;
+}
+
+.ledger__input {
+  width: 100%;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.ledger__frequency {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.ledger__frequency .ledger__input:first-child {
+  width: 3.25rem;
+}
+
+.ledger__computed {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.ledger__checkbox {
+  justify-self: center;
+}
+
+.ledger__actions {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.ledger__button {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.ledger__button--primary {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.ledger__button--danger:hover {
+  border-color: var(--danger);
+  color: var(--danger);
+}

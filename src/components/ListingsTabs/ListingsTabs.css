@@ -1,0 +1,25 @@
+.listings-tabs {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.listings-tabs__tab {
+  margin-bottom: -1px;
+  padding: 0.4rem 0.1rem 0.6rem;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.listings-tabs__tab--current {
+  border-bottom-color: var(--accent);
+  color: inherit;
+  font-weight: 600;
+}
+
+.listings-tabs__count {
+  font-size: 0.85rem;
+  color: var(--muted);
+}

@@ -1,0 +1,19 @@
+.delete-button {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--danger);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.delete-button--restore {
+  color: var(--accent);
+}
+
+.delete-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}

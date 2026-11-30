@@ -1,0 +1,34 @@
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.form-field__label {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.form-field__input {
+  width: 100%;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+
+.form-field__input--invalid {
+  border-color: var(--danger);
+}
+
+.form-field__hint {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.form-field__error {
+  color: var(--danger);
+  font-size: 0.8rem;
+}

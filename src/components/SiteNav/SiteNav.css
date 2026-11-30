@@ -1,0 +1,21 @@
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.9rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.site-nav__brand {
+  margin-right: auto;
+  font-weight: 700;
+}
+
+.site-nav__link {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-nav__link:hover {
+  color: var(--foreground);
+}
